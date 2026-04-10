@@ -1,0 +1,26 @@
+import turtle
+turtle.Screen().bgcolor("pink")
+turtle.Screen().setup(300,400)
+polygon=turtle.Turtle()
+for i in range(6):
+    polygon.forward(70)
+    polygon.right(60)
+turtle.done()
+print("***********************************************************************")
+board.forward(100)
+board.left(120)
+board.forward(100)
+board.left(120)
+board.penup
+board.right(150)
+board.forward(50)
+board.penup
+board.right(90)
+board.forward(100)
+board.right(120)
+board.forward(100)
+board.right(120)
+board.forward(100)
+board.right(120)
+board.forward(100)
+turtle.done()
